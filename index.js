@@ -1,84 +1,103 @@
+// Quiz questions and answers.
+// "text: " is where each answer goes
+// "types: " is which athlete the answers correlates too.
 const quizData = [
   {
     question: "What is your favorite sport?",
     options: [
-      { text: "Tennis", types: ["Frances Tiafoe", "Novak Djokovic", "Naomi Osaka"]},
-      { text: "Soccer", types: ["Luis Diaz", "Cristiano Ronaldo"]},
-      { text: "Basketball", types: ["Giannis Antetokounmpo", "Michael Jordan"]},
+      { text: "Tennis", types: ["Frances Tiafoe"]},
+      { text: "Soccer", types: ["Luis Diaz"]},
+      { text: "Basketball", types: ["Giannis Antetokounmpo", "Magic Johnson"]},
       { text: "Swimming", types: ["Lia Thomas"]},
       { text: "Rugby", types: ["Ilona Maher"]},
-      { text: "Baseball", types: ["Xander Bogaerts", "Derek Jeter"]},
+      { text: "Baseball", types: ["Xander Bogaerts", "Derek Jetter"]},
       { text: "Track and Field", types: ["Wilma Rudolph"]},
       { text: "Golf", types: ["Michael Jordan"]},
-      { text: "Football", types: ["Cristiano Ronaldo"]},
+      { text: "Football", types: ["Cristiano Ronaldo", "Johnny Unitas"]},
       { text: "Lacrosse", types: ["Novak Djokovic"]},
       { text: "Gymnastics", types: ["Simone Biles"]},
-      { text: "Volleyball", types: ["Naomi Osaka"]}
+      { text: "Volleyball", types: ["Naomi Osaka"]},
+      { text: "Ice Hockey", types:["Wayne Gretzky"]},
+      { text: "Boxing", types:["Muhammad Ali"]},
+      { text: "Softball", types:["Billie Jean King"]}
     ]
   },
   {
     question: "What is your favorite quality in a person?",
     options: [
-      { text: "Being Yourself", types:["Lia Thomas", "Naomi Osaka" ]},
+      { text: "Being Yourself", types:["Lia Thomas", "Muhammad Ali"]},
       { text: "Being Supportive", types:["Ilona Maher"] },
       { text: "Being Humble", types:["Giannis Antetokounmpo"] },
       { text: "Being Funny", types:["Luis Diaz"]},
-      { text: "Being Kind", types:["Frances Tiafoe","Wilma Rudolph"]},
-      { text: "Being Loyal", types:["Xander Bogaerts","Derek Jeter"]},
+      { text: "Being Kind", types:["Frances Tiafoe"]},
+      { text: "Being Loyal", types:["Xander Bogaerts","Derek Jetter"]},
       { text: "Having Beliefs", types:["Wilma Rudolph"]},
-      { text: "Accountability", types:["Michael Jordan"]},
+      { text: "Accountability", types:["Michael Jordan", "Johnny Unitas"]},
       { text: "Being Disciplined", types:["Cristiano Ronaldo"]},
       { text: "Being Grateful", types:["Novak Djokovic"]},
       { text: "Honesty", types:["Simone Biles"]},
-      { text: "Being Empathetic", types:["Naomi Osaka"]}
+      { text: "Being Empathetic", types:["Naomi Osaka"]},
+      { text: "Generosity", types:["Magic Johnson"]},
+      { text: "Humility", types:["Wayne Gretzky"]},
+      { text: "Courage", types:["Billie Jean King"]}
     ]
   },
   {
     question: "What is your lucky number?",
     options: [
       { text: "13", types:["Ilona Maher" ]},
-      { text: "7", types:["Luis Diaz", "Giannis Antetokounmpo", "Cristiano Ronaldo"]},
-      { text: "34", types:["Giannis Antetokounmpo"]},
-      { text: "20", types:["Frances Tiafoe" ]},
-      { text: "50", types:["Lia Thomas" ]},
-      { text: "2", types:["Xander Bogaerts","Derek Jeter"]},
+      { text: "7", types:["Luis Diaz", "Cristiano Ronaldo"]},
+      { text: "38", types:["Giannis Antetokounmpo"]},
+      { text: "20", types:["Frances Tiafoe"]},
+      { text: "500", types:["Lia Thomas" ]},
+      { text: "15", types:["Xander Bogaerts", "Derek Jetter"]},
       { text: "3", types:["Wilma Rudolph"]},
       { text: "23", types:["Michael Jordan"]},
-      { text: "1", types:["Novak Djokovic"]},
-      { text: "4", types:["Simone Biles", "Naomi Osaka"]}
+      { text: "1", types:["Novak Djokovic", "Muhammad Ali"]},
+      { text: "4", types:["Simone Biles", "Naomi Osaka"]},
+      { text: "32", types:["Magic Johnson"]},
+      { text: "99", types:["Wayne Gretzky"]},
+      { text: "19", types:["Johnny Unitas"]},
+      { text: "11", types:["Billie Jean King"]}
     ]
   },
   {
     question: "Whats foods catch your eye?",
     options: [
-      { text: "Fish with Rice", types:["Luis Diaz" ]},
-      { text: "Oreos and Milk", types:["Giannis Antetokounmpo" ]},
-      { text: "Bread with Butter", types:["Ilona Maher" ]},
-      { text: "Bananas", types:["Lia Thomas" ]},
-      { text: "French Fries", types:["Frances Tiafoe"]},
-      { text: "A Caribbean Meal", types:["Xander Bogaerts"]},
-      { text: "Fried Chicken and Collard Greens", types:["Wilma Rudolph"]},
-      { text: "Steak", types:["Michael Jordan"]},
-      { text: "Cod", types:["Cristiano Ronaldo"]},
-      { text: "Plant Based Meals", types:["Novak Djokovic"]},
-      { text: "Pepperoni Pizza", types:["Simone Biles"]},
+      { text: "Tacos", types:["Luis Diaz" ]},
+      { text: "Soup", types:["Giannis Antetokounmpo" ]},
+      { text: "Chicken Tenders", types:["Ilona Maher" ]},
+      { text: "Mac n Cheese", types:["Lia Thomas" ]},
+      { text: "Ramen", types:["Xander Bogaerts"]},
+      { text: "Fried Chicken and Collard Greens", types:["Wilma Rudolph", "Muhammad Ali"]},
+      { text: "Steak and Potatoes", types:["Michael Jordan", "Johnny Unitas"]},
+      { text: "Rice Bowl", types:["Cristiano Ronaldo"]},
+      { text: "Salad", types:["Novak Djokovic"]},
+      { text: "Pizza", types:["Simone Biles"]},
       { text: "Sushi", types:["Naomi Osaka"]},
-      { text: "Spaghetti & Meatballs", types:["Derek Jeter"]}
+      { text: "Spaghetti & Meatballs", types:["Derek Jetter"]},
+      { text: "Burgers and Fries", types:["Frances Tiafoe", "Magic Johnson"]},
+      { text: "Hot Dogs", types:["Wayne Gretzky"]},
+      { text: "Your Parent's Cookng", types:["Billie Jean King"]}
     ]
   },
   {
     question: "If you could have one superpower, what would it be?",
     options: [
-      { text: "Unlimited Stamina", types:["Lia Thomas", "Cristiano Ronaldo"]},
+      { text: "Unlimited Stamina", types:["Lia Thomas"]},
       { text: "Elastic", types:["Giannis Antetokounmpo", "Novak Djokovic" ]},
       { text: "Lightning Fast Reflexes", types: ["Frances Tiafoe" ]},
       { text: "Super Speed", types:["Ilona Maher", "Wilma Rudolph" ]},
       { text: "Spidey-Senses", types:["Luis Diaz" ]},
       { text: "Teleportation", types:["Xander Bogaerts"]},
       { text: "Leap", types:["Cristiano Ronaldo"]},
-      { text: "Flight", types:["Michael Jordan"]},
-      { text: "Defying Gravity", types:["Simone Biles"]},
-      { text: "Invisibility", types:["Naomi Osaka","Derek Jeter"]}
+      { text: "Flight", types:["Michael Jordan", "Simone Biles"]},
+      { text: "Invisibility", types:["Naomi Osaka","Derek Jetter"]},
+      { text: "Super Vision", types:["Magic Johnson"]},
+      { text: "Psychic", types:["Wayne Gretzky"]},
+      { text: "Super Strength", types:["Muhammad Ali"]},
+      { text: "Telekinesis", types:["Johnny Unitas"]},
+      { text: "Healing", types:["Billie Jean King"]},
     ]
   },
   {
@@ -86,15 +105,17 @@ const quizData = [
     options: [
       { text: "The Netherlands", types:["Ilona Maher"]},
       { text: "Japan", types:["Frances Tiafoe","Naomi Osaka"]},
-      { text: "Florida", types:["Lia Thomas"]},
+      { text: "Paris", types:["Billie Jean King"]},
       { text: "Greece", types:["Giannis Antetokounmpo"]},
       { text: "Colombia", types:["Luis Diaz"]},
       { text: "Aruba", types:["Xander Bogaerts"]},
       { text: "Rome", types:["Wilma Rudolph"]},
-      { text: "A Coastel Getaway", types:["Michael Jordan"]},
+      { text: "A Coastel Getaway", types:["Michael Jordan", "Magic Johnson"]},
       { text: "Madeira, Portugal", types:["Cristiano Ronaldo"]},
-      { text: "Anywhere is a Vacation", types:["Novak Djokovic", "Simone Biles"]},
-      { text: "The Bahamas", types:["Derek Jeter"]}
+      { text: "Anywhere is a Vacation", types:["Novak Djokovic", "Simone Biles", "Muhammad Ali"]},
+      { text: "The Bahamas", types:["Derek Jetter"]},
+      { text: "Explore a new State", types:["Lia Thomas", "Wayne Gretzky"]},
+      { text: "Travel? I'd rather be in my bed", types:["Johnny Unitas"]},
     ]
   },
   {
@@ -105,25 +126,29 @@ const quizData = [
       { text: "Choose to change your mindset", types:["Ilona Maher", "Novak Djokovic", "Simone Biles"]},
       { text: "Create more daily good habits", types:["Frances Tiafoe"]},
       { text: "Try harder next time", types:["Giannis Antetokounmpo"]},
-      { text: "Stay calm, review, and get back to work", types:["Xander Bogaerts"]},
+      { text: "Stay calm, review, and get back to work", types:["Xander Bogaerts", "Wayne Gretzky"]},
       { text: "Take small steps forward and get back on track", types:["Wilma Rudolph"]},
-      { text: "Outwork everybody else", types:["Michael Jordan"]},
-      { text: "Immediately get back to work", types:["Cristiano Ronaldo"]},
+      { text: "Outwork everybody else", types:["Michael Jordan", "Muhammad Ali"]},
+      { text: "Immediately get back to work", types:["Cristiano Ronaldo", "Johnny Unitas"]},
       { text: "Reflect on past obstacles", types:["Naomi Osaka"]},
-      { text: "Own the mistake", types:["Derek Jeter"]}
+      { text: "Own the mistake", types:["Derek Jetter"]},
+      { text: "Stay positive", types:["Magic Johnson"]},
+      { text: "Cry it out", types:["Billie Jean King"]},
     ]
   },
   {
     question: "As an overwhelming underdog, what do you want people to remember you for?",
     options: [
-      { text: "How you played in your sport, as an athlete ", types:["Luis Diaz", "Derek Jeter"]},
-      { text: "Inspiring people in your community ", types:["Lia Thomas"]},
-      { text: "Being real and vulnerable ", types:["Ilona Maher", "Naomi Osaka"]},
-      { text: "Your work ethic", types:["Giannis Antetokounmpo", "Cristiano Ronaldo"]},
+      { text: "How you played in your sport, as an athlete", types:["Luis Diaz", "Derek Jetter", "Wayne Gretzky"]},
+      { text: "Inspiring people in your community", types:["Lia Thomas", "Muhammad Ali"]},
+      { text: "Being real and vulnerable", types:["Ilona Maher", "Naomi Osaka"]},
+      { text: "Your work ethic", types:["Giannis Antetokounmpo", "Cristiano Ronaldo", "Johnny Unitas"]},
       { text: "How you were as a person, outside of your sport", types:["Frances Tiafoe"]},
       { text: "Someone who played the game the right way", types:["Xander Bogaerts"]},
       { text: "Never giving up", types:["Wilma Rudolph" , "Michael Jordan", "Novak Djokovic"]},
-      { text: "Having fun", types:["Simone Biles"]}
+      { text: "Having fun", types:["Simone Biles"]},
+      { text: "Staying optimistic", types:["Magic Johnson"]},
+      { text: "Someone who always treats everyone with respect", types:["Billie Jean King"]}
     ]
   },
   {
@@ -133,11 +158,11 @@ const quizData = [
       { text: "Superhero Adventure", types:["Giannis Antetokounmpo"]},
       { text: "Disney Princess movie", types:["Ilona Maher"]},
       { text: "Documentary ", types:["Luis Diaz"]},
-      { text: "True-Life Drama", types:["Lia Thomas", "Derek Jeter"]},
-      { text: "Sports Drama", types:["Xander Bogaerts"]},
-      { text: "Biography", types:["Wilma Rudolph"]},
+      { text: "True-Life Drama", types:["Lia Thomas", "Derek Jetter"]},
+      { text: "Sports Drama", types:["Xander Bogaerts", "Magic Johnson", "Wayne Gretzky", "Johnny Unitas"]},
+      { text: "Biography", types:["Wilma Rudolph", "Billie Jean King"]},
       { text: "Thriller", types:["Michael Jordan"]},
-      { text: "Action", types:["Cristiano Ronaldo"]},
+      { text: "Action", types:["Cristiano Ronaldo", "Muhammad Ali"]},
       { text: "Psychological Drama", types:["Novak Djokovic"]},
       { text: "Coming-of-Age", types:["Simone Biles"]},
       { text: "Indie Drama", types:["Naomi Osaka"]}
@@ -146,36 +171,22 @@ const quizData = [
   {
     question: "What is your favorite thing to do in your free time?",
     options: [
-      { text: "Cooking", types:["Ilona Maher"]},
-      { text: "Listening to music ", types:["Luis Diaz"]},
-      { text: "Spending time with family", types:["Giannis Antetokounmpo", "Xander Bogaerts", "Novak Djokovic"]},
+      { text: "Arts and Crafts", types:["Ilona Maher"]},
+      { text: "Listening to music", types:["Luis Diaz"]},
+      { text: "Spending time with family", types:["Giannis Antetokounmpo", "Xander Bogaerts", "Wayne Gretzky"]},
       { text: "Playing video games", types:["Lia Thomas"]},
       { text: "Watching shows/movies on Netflix", types:["Frances Tiafoe"]},
       { text: "Running outdoors", types:["Wilma Rudolph"]},
       { text: "Practing a sport", types:["Michael Jordan"]},
-      { text: "Working out", types:["Cristiano Ronaldo"]},
-      { text: "Practice mindfulness", types:["Novak Djokovic"]},
+      { text: "Working out", types:["Cristiano Ronaldo", "Johnny Unitas"]},
+      { text: "Mindfulness", types:["Novak Djokovic"]},
       { text: "Shopping", types:["Simone Biles", "Naomi Osaka"]},
-      { text: "Sleeping", types:["Derek Jeter"]}
+      { text: "Sleeping", types:["Derek Jetter"]},
+      { text: "Mentoring", types:["Magic Johnson"]},
+      { text: "Magic Tricks", types:["Muhammad Ali"]},
+      { text: "Reading", types:["Billie Jean King"]}
     ]
-  }/*,
-  {
-    question: "Which adventure sounds the most exciting to you?",
-    options: [
-      { text: "Exploring a new place you have never visited!", types:["Luis Diaz"]},
-      { text: "Doing a puzzle with friends to sharpen your mind and have fun!", types:["Frances Tiafoe"]},
-      { text: "Going on a bike ride in a beach town near the ocean!", types:["Giannis Antetokounmpo"]},
-      { text: "Playing an open-world video game where you defeat monsters and explore castles!", types:["Lia Thomas"]},
-      { text: "Going kayaking to explore a giant hidden lake!", types:["Ilona Maher"]},
-      { text: "Vacationing to islands", types:["Xander Bogaerts"]},
-      { text: "Breaking barriers across the globe", types:["Wilma Rudolph"]},
-      { text: "Playing a new sport with your friends", types:["Michael Jordan"]},
-      { text: "Chasing a new record", types:["Cristiano Ronaldo"]},
-      { text: "An intense chess match", types:["Novak Djokovic"]},
-      { text: "Performing a talent on stage!", types:["Simone Biles"]},
-      { text: "Explore a city for its culture!", types:["Naomi Osaka"]}
-    ]
-  }*/
+  }
 ];
 
 // Track scores using the full names as keys
@@ -192,7 +203,12 @@ const userScores = {
   "Novak Djokovic": 0,
   "Simone Biles": 0,
   "Naomi Osaka": 0,
-  "Derek Jeter": 0
+  "Derek Jetter": 0,
+  "Magic Johnson": 0,
+  "Wayne Gretzky": 0,
+  "Johnny Unitas": 0,
+  "Muhammad Ali": 0,
+  "Billie Jean King": 0
 };
 
 // Store descriptions and images using the exact same full names as keys
@@ -257,10 +273,35 @@ const athleteInfo = {
     longDescription: "",
     image: "naomi-osaka.png"
   },
-  "Derek Jeter": {
-    description: "Your Overwhelming Underdog is Derek Jeter!",
+  "Derek Jetter": {
+    description: "Your Overwhelming Underdog is Derek Jetter!",
     longDescription: "",
-    image: "derek-jeter.png"
+    image: "derek-Jetter.png"
+  },
+  "Magic Johnson": {
+    description: "",
+    longDescription: "",
+    image: "magic-johnson.png"
+  },
+  "Wayne Gretzky": {
+    description: "",
+    longDescription: "",
+    image: "wayne-Gretzky.png"
+  },
+  "Johnny Unitas": {
+    description: "",
+    longDescription: "",
+    image: "johnny-unitas.png"
+  },
+  "Muhammad Ali": {
+    description: "",
+    longDescription: "",
+    image: "muhammad-ali.png"
+  },
+  "Billie Jean King": {
+    description: "",
+    longDescription: "",
+    image: "billie-jean-king.png"
   }
 };
 
