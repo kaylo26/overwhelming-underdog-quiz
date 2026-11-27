@@ -10,7 +10,7 @@ const quizData = [
       { text: "Basketball", types: ["Giannis Antetokounmpo", "Magic Johnson"]},
       { text: "Swimming", types: ["Lia Thomas"]},
       { text: "Rugby", types: ["Ilona Maher"]},
-      { text: "Baseball", types: ["Xander Bogaerts", "Derek Jetter"]},
+      { text: "Baseball", types: ["Xander Bogaerts", "Derek Jeter"]},
       { text: "Track and Field", types: ["Wilma Rudolph"]},
       { text: "Golf", types: ["Michael Jordan"]},
       { text: "Football", types: ["Cristiano Ronaldo", "Johnny Unitas"]},
@@ -30,7 +30,7 @@ const quizData = [
       { text: "Being Humble", types:["Giannis Antetokounmpo"] },
       { text: "Being Funny", types:["Luis Diaz"]},
       { text: "Being Kind", types:["Frances Tiafoe"]},
-      { text: "Being Loyal", types:["Xander Bogaerts","Derek Jetter"]},
+      { text: "Being Loyal", types:["Xander Bogaerts","Derek Jeter"]},
       { text: "Having Beliefs", types:["Wilma Rudolph"]},
       { text: "Accountability", types:["Michael Jordan", "Johnny Unitas"]},
       { text: "Being Disciplined", types:["Cristiano Ronaldo"]},
@@ -50,7 +50,7 @@ const quizData = [
       { text: "38", types:["Giannis Antetokounmpo"]},
       { text: "20", types:["Frances Tiafoe"]},
       { text: "500", types:["Lia Thomas" ]},
-      { text: "15", types:["Xander Bogaerts", "Derek Jetter"]},
+      { text: "15", types:["Xander Bogaerts", "Derek Jeter"]},
       { text: "3", types:["Wilma Rudolph"]},
       { text: "23", types:["Michael Jordan"]},
       { text: "1", types:["Novak Djokovic", "Muhammad Ali"]},
@@ -62,7 +62,7 @@ const quizData = [
     ]
   },
   {
-    question: "Whats foods catch your eye?",
+    question: "What foods catch your eye?",
     options: [
       { text: "Tacos", types:["Luis Diaz" ]},
       { text: "Soup", types:["Giannis Antetokounmpo" ]},
@@ -75,10 +75,10 @@ const quizData = [
       { text: "Salad", types:["Novak Djokovic"]},
       { text: "Pizza", types:["Simone Biles"]},
       { text: "Sushi", types:["Naomi Osaka"]},
-      { text: "Spaghetti & Meatballs", types:["Derek Jetter"]},
+      { text: "Spaghetti & Meatballs", types:["Derek Jeter"]},
       { text: "Burgers and Fries", types:["Frances Tiafoe", "Magic Johnson"]},
       { text: "Hot Dogs", types:["Wayne Gretzky"]},
-      { text: "Your Parent's Cookng", types:["Billie Jean King"]}
+      { text: "Your Parent's Cooking", types:["Billie Jean King"]}
     ]
   },
   {
@@ -92,7 +92,7 @@ const quizData = [
       { text: "Teleportation", types:["Xander Bogaerts"]},
       { text: "Leap", types:["Cristiano Ronaldo"]},
       { text: "Flight", types:["Michael Jordan", "Simone Biles"]},
-      { text: "Invisibility", types:["Naomi Osaka","Derek Jetter"]},
+      { text: "Invisibility", types:["Naomi Osaka","Derek Jeter"]},
       { text: "Super Vision", types:["Magic Johnson"]},
       { text: "Psychic", types:["Wayne Gretzky"]},
       { text: "Super Strength", types:["Muhammad Ali"]},
@@ -113,7 +113,7 @@ const quizData = [
       { text: "A Coastel Getaway", types:["Michael Jordan", "Magic Johnson"]},
       { text: "Madeira, Portugal", types:["Cristiano Ronaldo"]},
       { text: "Anywhere is a Vacation", types:["Novak Djokovic", "Simone Biles", "Muhammad Ali"]},
-      { text: "The Bahamas", types:["Derek Jetter"]},
+      { text: "The Bahamas", types:["Derek Jeter"]},
       { text: "Explore a new State", types:["Lia Thomas", "Wayne Gretzky"]},
       { text: "Travel? I'd rather be in my bed", types:["Johnny Unitas"]},
     ]
@@ -131,7 +131,7 @@ const quizData = [
       { text: "Outwork everybody else", types:["Michael Jordan", "Muhammad Ali"]},
       { text: "Immediately get back to work", types:["Cristiano Ronaldo", "Johnny Unitas"]},
       { text: "Reflect on past obstacles", types:["Naomi Osaka"]},
-      { text: "Own the mistake", types:["Derek Jetter"]},
+      { text: "Own the mistake", types:["Derek Jeter"]},
       { text: "Stay positive", types:["Magic Johnson"]},
       { text: "Cry it out", types:["Billie Jean King"]},
     ]
@@ -139,10 +139,11 @@ const quizData = [
   {
     question: "As an overwhelming underdog, what do you want people to remember you for?",
     options: [
-      { text: "How you played in your sport, as an athlete", types:["Luis Diaz", "Derek Jetter", "Wayne Gretzky"]},
+      { text: "How you played in your sport, as an athlete", types:["Luis Diaz", "Derek Jeter", "Wayne Gretzky"]},
       { text: "Inspiring people in your community", types:["Lia Thomas", "Muhammad Ali"]},
       { text: "Being real and vulnerable", types:["Ilona Maher", "Naomi Osaka"]},
-      { text: "Your work ethic", types:["Giannis Antetokounmpo", "Cristiano Ronaldo", "Johnny Unitas"]},
+      { text: "Your work ethic", types:["Giannis Antetokounmpo", "Johnny Unitas"]},
+      { text: "Being Popular", types:["Cristiano Ronaldo"]},
       { text: "How you were as a person, outside of your sport", types:["Frances Tiafoe"]},
       { text: "Someone who played the game the right way", types:["Xander Bogaerts"]},
       { text: "Never giving up", types:["Wilma Rudolph" , "Michael Jordan", "Novak Djokovic"]},
@@ -158,7 +159,7 @@ const quizData = [
       { text: "Superhero Adventure", types:["Giannis Antetokounmpo"]},
       { text: "Disney Princess movie", types:["Ilona Maher"]},
       { text: "Documentary ", types:["Luis Diaz"]},
-      { text: "True-Life Drama", types:["Lia Thomas", "Derek Jetter"]},
+      { text: "True-Life Drama", types:["Lia Thomas", "Derek Jeter"]},
       { text: "Sports Drama", types:["Xander Bogaerts", "Magic Johnson", "Wayne Gretzky", "Johnny Unitas"]},
       { text: "Biography", types:["Wilma Rudolph", "Billie Jean King"]},
       { text: "Thriller", types:["Michael Jordan"]},
@@ -181,7 +182,7 @@ const quizData = [
       { text: "Working out", types:["Cristiano Ronaldo", "Johnny Unitas"]},
       { text: "Mindfulness", types:["Novak Djokovic"]},
       { text: "Shopping", types:["Simone Biles", "Naomi Osaka"]},
-      { text: "Sleeping", types:["Derek Jetter"]},
+      { text: "Sleeping", types:["Derek Jeter"]},
       { text: "Mentoring", types:["Magic Johnson"]},
       { text: "Magic Tricks", types:["Muhammad Ali"]},
       { text: "Reading", types:["Billie Jean King"]}
@@ -203,7 +204,7 @@ const userScores = {
   "Novak Djokovic": 0,
   "Simone Biles": 0,
   "Naomi Osaka": 0,
-  "Derek Jetter": 0,
+  "Derek Jeter": 0,
   "Magic Johnson": 0,
   "Wayne Gretzky": 0,
   "Johnny Unitas": 0,
@@ -273,10 +274,10 @@ const athleteInfo = {
     longDescription: "",
     image: "naomi-osaka.png"
   },
-  "Derek Jetter": {
-    description: "Your Overwhelming Underdog is Derek Jetter!",
+  "Derek Jeter": {
+    description: "Your Overwhelming Underdog is Derek Jeter!",
     longDescription: "",
-    image: "derek-Jetter.png"
+    image: "derek-Jeter.png"
   },
   "Magic Johnson": {
     description: "",
