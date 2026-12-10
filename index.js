@@ -110,7 +110,7 @@ const quizData = [
       { text: "Colombia", types:["Luis Diaz"]},
       { text: "Aruba", types:["Xander Bogaerts"]},
       { text: "Rome", types:["Wilma Rudolph"]},
-      { text: "A Coastel Getaway", types:["Michael Jordan", "Magic Johnson"]},
+      { text: "A Coastal Getaway", types:["Michael Jordan", "Magic Johnson"]},
       { text: "Madeira, Portugal", types:["Cristiano Ronaldo"]},
       { text: "Anywhere is a Vacation", types:["Novak Djokovic", "Simone Biles", "Muhammad Ali"]},
       { text: "The Bahamas", types:["Derek Jeter"]},
@@ -155,12 +155,13 @@ const quizData = [
   {
     question: "If your life were a movie, what type of movie would you wanna be?",
     options: [
-      { text: "Heartwarming Comedy ", types:["Frances Tiafoe"]},
-      { text: "Superhero Adventure", types:["Giannis Antetokounmpo"]},
+      { text: "Heartwarming Comedy", types:["Frances Tiafoe"]},
+      { text: "Superhero Movie", types:["Giannis Antetokounmpo"]},
       { text: "Disney Princess movie", types:["Ilona Maher"]},
-      { text: "Documentary ", types:["Luis Diaz"]},
+      { text: "Documentary", types:["Luis Diaz"]},
       { text: "True-Life Drama", types:["Lia Thomas", "Derek Jeter"]},
-      { text: "Sports Drama", types:["Xander Bogaerts", "Magic Johnson", "Wayne Gretzky", "Johnny Unitas"]},
+      { text: "Sports Drama", types:["Xander Bogaerts", "Wayne Gretzky", "Johnny Unitas"]},
+      { text: "Romance", types:["Magic Johnson"]},
       { text: "Biography", types:["Wilma Rudolph", "Billie Jean King"]},
       { text: "Thriller", types:["Michael Jordan"]},
       { text: "Action", types:["Cristiano Ronaldo", "Muhammad Ali"]},
@@ -215,18 +216,18 @@ const userScores = {
 // Store descriptions and images using the exact same full names as keys
 const athleteInfo = {
   "Frances Tiafoe": {
-    description: "Your Overwhelming Underdog is Frances Tiafoe! You have a huge heart and a bigger appetite for French Fries. Similar to Frances, you have amazing perseverance and such discipline when it comes to getting things done! Nicknamed “Big Foe”, Frances had to overcome many family financial struggles in his younger years and doubts of his abilities before becoming a tennis superstar. Frances proved that coming from struggle and facing it head on only makes you stronger, and you are a reflection of him! And that is what we call an Overwhelming Underdog!",
-    longDescription: "While Tiafoe has enjoyed much success in his professional career as a tennis; being Ranked No. 8 worldwide in the men's single category. His story might prove to be even more impressive than his career starts. His parents, Frances Sr. and Alfina, migrated to the United States to escape civil war in their native Sierra Leone, settling in Maryland. His mother, a nurse, worked long hours, leading Frances and his brother to spend most of their time at the tennis facilities where his dad worked as the head of maintenance. Frances would play using borrowed equipment and even sleep in a storage or break room or two.",
+    description: "Your Overwhelming Underdog is Frances Tiafoe! You have a huge heart and a bigger appetite for French Fries. Similar to Frances, you have amazing perseverance and such discipline when it comes to getting things done! Nicknamed “Big Foe”, Frances had to overcome many family financial struggles in his younger years and doubts about his abilities before becoming a tennis superstar. Frances proved that coming from struggle and facing it head-on only makes you stronger, and you are a reflection of him! And that is what we call an Overwhelming Underdog!",
+    longDescription: "Tiafoe has enjoyed much success in his professional career as a tennis player, being ranked No. 8 worldwide in the men's singles category. His story might prove to be even more impressive than his career starts. His parents, Frances Sr. and Alphina, migrated to the United States to escape civil war in their native Sierra Leone, settling in Maryland. His mother, who was a nurse, worked long hours, causing Frances and his brother to spend most of their time at the tennis facilities where his dad worked as the head of maintenance. Frances would play tennis using borrowed equipment and sleep in a storage room in the facility, sharing a massage bed to sleep on with his brother. Frances did not have the luxury of growing up in stable living conditions, but he always made the best of a bad situation. As a kid, he taught himself tennis by hitting balls using hand-me-down rackets against a wall. Most people would have thought this idea was pointless, but this very action is what caught the attention of a nearby tennis coach at the facility. He saw the hunger to truly learn tennis in his eye, and arranged for him to have proper tennis lessons free of charge! Frances Tiafoe never let his situation define his ability, and did whatever he could to make his dream a reality. “Big Foe” showed the world that it is not about how you start... it is about how you finish!",
     image: "frances-tiafoe.png"
   },
   "Luis Diaz": {
-    description: "Your Overwhelming Underdog is Luis Diaz! You are the funniest person in the room, and you always radiate positive energy to whoever surrounds you. You prioritize yourself on your long-lasting endurance, whether it’s on the field or in your daily life! Just like Luis Diaz, you are someone who keeps your loved ones close to your heart and uses them as motivation to keep going! Luis used his powerful determination from a young age when he overcame being underweight in his sport and struggling with poverty at a young age. He did not let a physical issue stop him from achieving his dreams and chose to pivot his loss into a win! Just as an Overwhelming Underdog would!",
+    description: "Your Overwhelming Underdog is Luis Diaz! You are the funniest person in the room, and you always radiate positive energy to whoever surrounds you. You prioritize yourself and your long-lasting endurance, whether it is on the field or in your daily life! Just like Luis Diaz, you are someone who keeps your loved ones close to your heart and uses them as motivation to keep going! Luis used his powerful determination from a young age when he overcame being underweight in his sport and struggling with poverty at a young age. He did not let a physical issue stop him from achieving his dreams and chose to pivot his loss into a win! Just as an Overwhelming Underdog would!",
     longDescription: "Luis Díaz grew up in poverty in Colombia as part of the Wayuu Indigenous community. As a child, he struggled with malnutrition and did not have many resources to help him become a professional soccer player. He also dealt with difficult family situations, including the kidnapping of his father. Despite everything he went through, Díaz continued working toward his dream of becoming a professional athlete. His hard work paid off, and he eventually played for major soccer clubs like Liverpool and Bayern Munich.",
     image: "luis-diaz.png"
   },
   "Giannis Antetokounmpo": {
-    description: "Your Overwhelming Underdog is Giannis Antetokounmpo!",
-    longDescription: "Giannis Antetokounmpo grew up in Athens, Greece, with Nigerian immigrant parents. His family struggled financially, and he grew up selling watches, sunglasses, bags, and other items with his older brother to help afford necessities. Giannis initially did not dream of becoming a basketball player, but he worked extremely hard despite not having the experience of other players. He would travel long distances on public transportation to get to basketball practice in Greece. After getting footage of himself showed to a basketball agent; several other NBA teams sent scouts to evaluate him. Now Giannis is one of the best modern NBA players in the league, with two NBA MVP trophies and also an NBA ring as the Finals MVP.",
+    description: "Your Overwhelming Underdog is Giannis Antetokounmpo! You are a force to be reckoned with and you resemble the true definition of hard work. Your superpower is accountability. You are amazing at being transparent and doing what you say you will do! You also would not mind being super stretchy too! When you are not enjoying a fun beach day, you are often hanging out with your family at home and spending quality time with them. Similar to Giannis, you take your work ethic very seriously when it comes to reaching your goals. Giannis and his family grew up in extreme poverty and food insecurity issues, but he did not let this stop him from taking his shot at his dream to become a basketball superstar! Giannis teaches us every day that an overwhelming underdog never shoots 100%, but they always overcome 100%!",
+    longDescription: "Giannis Antetokounmpo grew up in Athens, Greece, with Nigerian immigrant parents. His family struggled financially, and he grew up selling watches, sunglasses, bags, and other items with his older brother to help afford necessities. Giannis initially did not dream of becoming a basketball player, but he worked extremely hard despite not having the experience of other players. He would travel long distances on public transportation to get to basketball practice in Greece. After getting footage of himself showed to a basketball agent, several other NBA teams sent scouts to evaluate him. Now Giannis is one of the best modern NBA players in the league, with two NBA MVP trophies and also an NBA ring as the Finals MVP.",
     image: "giannis-antetokounmpo.png"
   },
   "Lia Thomas": {
@@ -235,7 +236,7 @@ const athleteInfo = {
     image: "lia-thomas.png"
   },
   "Ilona Maher": {
-    description: "Your Overwhelming Underdog is Ilona Maher",
+    description: "You are one of the strongest people in your circle, and you are always there to support others during the tough times. Your friends admire you for your mental and physical strength, as well as your contagious confidence in yourself! Even though you are an unstoppable force, you still enjoy the nicer things in life! You would not mind relaxing at home, watching Disney movies, and cooking your favorite meal with your family! Just like Ilona, you have a fearless mindset when it comes to facing your challenges head-on. You may take some time to come up with a solution to your problems, but you are never afraid of failing! Ilona overcame her negative personal struggles with body insecurity issues and turned them into something positive. Ilona teaches us that embracing your power is never a flaw—it is your greatest asset, and that exact mindset is what helped her become the Overwhelming Underdog in rugby that she is today!",
     longDescription: "",
     image: "ilona-maher.png"
   },
@@ -275,13 +276,13 @@ const athleteInfo = {
     image: "naomi-osaka.png"
   },
   "Derek Jeter": {
-    description: "Your Overwhelming Underdog is Derek Jeter!",
-    longDescription: "",
+    description: "Your Overwhelming Underdog is Derek Jeter! You are dedicated to your craft and loyal to a fault. Like Derek, you work as hard as you can and will push through the challenges in order to achieve success. But do not worry, because like Jeter, you can expect a nice vacation in the Bahamas as a reward. You love your family and are unafraid to lean on them for support, as they are your biggest motivators! Jeter will own his mistakes and refuse to let small losses steer him away from the big picture. You are probably the type of person to shock a crowd with your skills and leave a legacy greater than ever! You two share the best way to recharge: a good old-fashioned nap.",
+    longDescription: "Raised by mixed parents Charles and Dorothy, Derek spent his childhood being disciplined. His parents supported his aspirations with baseball, but they made sure that he had a perfect GPA in school, going so far as to make him and his siblings sign a handwritten contract that promised that they would get exceptional grades, abide by curfew, and steer clear of substances. Jeter played Little League baseball from 5th grade and was drafted by the Yankees after graduating high school with a batting average of 0.557. From there, Jeter had a great career with the Yankees as a shortstop and was the MVP of the All-Star Game and the World Series in 2000. He retired in 2014, but his legacy is forever imprinted in baseball as having the most hits by a shortstop in major league history!",
     image: "derek-Jeter.png"
   },
   "Magic Johnson": {
-    description: "",
-    longDescription: "",
+    description: " Your Overwhelming Underdog is Magic Johnson! You are best known for your generosity and willingness to see the good in everybody, even if that means bugging your parents by constantly asking: why? Extravagant gestures do not impress you; you prefer the classics. Like Magic, you stay optimistic, even when you are experiencing setbacks, because deep down you know that it is necessary for you to come back stronger. You are good with your words and like to share your wisdom with others. This ranges from helping classmates with their schoolwork to sharing a fun fact you read one weekend! You do not ask for much, and in return, you receive the most, and you do not brag about it.",
+    longDescription: "Magic Johnson grew up in a crowded home with nine siblings and two working parents. His mother worked as a school custodian while his father was constantly working and had multiple jobs where he advised Magic, “Do not do the job halfway; do it right.” With his father's words in mind, Magic approached his high school basketball team with the same headspace. Despite being outcast by his classmates, he refused to give up and used their bullying as a way to understand others. He earned the nickname Magic because of his entertaining ball-handling and led his team to win state championships in 1977. After college, he was recruited to the Lakers and left after contracting HIV in 1991, but not without winning 5 championships, playing 5 positions, entering the Naismith Memorial Basketball Hall of Fame, being named MVP three times in the league, and being in the top 50 greatest players in NBA history in 1996.",
     image: "magic-johnson.png"
   },
   "Wayne Gretzky": {
@@ -290,8 +291,8 @@ const athleteInfo = {
     image: "wayne-Gretzky.png"
   },
   "Johnny Unitas": {
-    description: "",
-    longDescription: "",
+    description: "Your Overwhelming Underdog is Johnny Unitas! You were likely dealt a poor hand, but you do not let that get under your skin. In fact, you own it. Like Johnny, you have a big appetite, but not just for food. You are a record breaker and celebrate by decompressing with your favorite hobby. You are likely handsy and enjoy arts and crafts or weightlifting; things that keep your body moving. It must be hard to sit still in your seat for long when you are just itching to start the next activity! It is never a dull moment with you!",
+    longDescription: "Johnny was raised by a single mother after his father died when he was five. Because of that, he focused on his work ethic and started playing football in high school as his team's starting quarterback. However, he was significantly underweight, which led to him being rejected from playing football by many colleges until he got a scholarship to the University of Louisville. It was there that he grew into a fuller size best suited for a football player, and he was drafted by the Pittsburgh Steelers but was unfortunately let go before their season began. Disappointed but not defeated, Johnny started working in construction until he was signed by the Baltimore Colts a year later. From there, Johnny led the Colts to an overtime victory against the Giants and became known as a rags-to-riches hero, getting elected to the Pro Football Hall of Fame in 1979.",
     image: "johnny-unitas.png"
   },
   "Muhammad Ali": {
